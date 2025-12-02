@@ -1,0 +1,120 @@
+body{ 
+    background-color: hsl(233, 47%, 7%); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 1000px;
+}
+  
+h1{ 
+font-size: 40px; 
+color: white;
+} 
+span{ 
+    color: hsl(277, 64%, 61%);
+} 
+.gugu{ 
+    width: 450px;   
+    margin-top: 40px; 
+    margin-left: 50px;
+
+} 
+.gaga{ 
+    display: flex; 
+        background-color: hsl(244, 37%, 16%); 
+        border-radius: 5px; 
+        margin-top: 120px;
+} 
+p{ 
+    color: hsla(0, 0%, 100%, 0.75);
+} 
+.gagu{ 
+    width:350px ;
+} 
+h2{ 
+    color: white; 
+    margin-left: 20px; 
+    margin-top: 20px;
+} 
+.gigi{
+     display: flex; 
+     justify-content: space-between; 
+     width: 400px;
+} 
+.goge{ 
+    background-image: url(image-header-desktop.jpg);
+width: 530px; 
+border-bottom-right-radius: 5px; 
+border-top-right-radius: 5px;
+}
+.img2{ 
+    width: 100%; 
+    height: 100%; 
+    opacity: 0.5; 
+    border-bottom-right-radius: 5px; 
+    border-top-right-radius: 5px;
+}  
+ 
+ 
+ 
+ @media (max-width: 1030px) { 
+    .gaga{ 
+        flex-direction: column-reverse;
+    }
+     .img2{ 
+        border-top-left-radius: 5px; 
+        border-top-right-radius: 5px; 
+        height: 300px;
+     } 
+        .goge{ 
+            border-top-left-radius: 5px; 
+            border-top-right-radius: 5px; 
+            height: 300px;
+        } 
+        .gigi{ 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center;
+        } 
+        .gugu{ 
+            width: 320px; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center;
+        }
+ } 
+ @media(max-width:530px){ 
+    .gaga{ 
+        width: 400px;
+    } 
+    .goge{ 
+        width: 400px;
+    } 
+    .img2{ 
+        width: 400px;
+    }
+ } 
+ @media(max-width:420px){ 
+    .gaga{ 
+        width: 300px;
+    } 
+    .goge{ 
+        width: 300px;
+    } 
+    .img2{ 
+        width: 300px;
+    } 
+    h1{ 
+        font-size: 25px; 
+    } 
+    .gugu{ 
+        width: 250px;
+    } 
+    p{ 
+        font-size: 14px;
+    } 
+    .gagu{ 
+        width: 220px;
+    }
+ }
